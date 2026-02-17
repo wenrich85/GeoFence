@@ -8,10 +8,10 @@
 import SwiftUI
 
 @main
-struct CeoFenceClassApp: App {
+struct GeoFenceClassApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            GeoFenceScreen()
         }
     }
 }
